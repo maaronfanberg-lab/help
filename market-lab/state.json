@@ -5,7 +5,7 @@
   "shares": 0.0,
   "first_close": 689.8099975585938,
   "first_date": "2026-11-20",
-  "last_processed": "2026-12-03",
+  "last_processed": "2026-12-04",
   "pending_target": false,
   "trades": [],
   "history": [
@@ -62,6 +62,12 @@
       "portfolio": 20.0,
       "benchmark": 21.431409,
       "close": 739.1799926757812
+    },
+    {
+      "date": "2026-12-04",
+      "portfolio": 20.0,
+      "benchmark": 21.109581,
+      "close": 728.0800170898438
     }
   ]
 }
