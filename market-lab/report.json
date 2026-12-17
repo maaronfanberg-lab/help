@@ -2,16 +2,16 @@
   "title": "Market Lab \u2014 paper trading only",
   "status": "ok",
   "error": null,
-  "updated_utc": "2026-12-16T10:18:17+00:00",
+  "updated_utc": "2026-12-17T03:32:19+00:00",
   "symbol": "SPY.US",
   "starting_virtual_dollars": 20.0,
   "current_virtual_dollars": 20.0,
   "virtual_profit_dollars": 0.0,
   "virtual_return_percent": 0.0,
-  "benchmark_virtual_dollars": 20.13685,
+  "benchmark_virtual_dollars": 20.18382,
   "max_drawdown_percent": 0.0,
-  "days_observed": 17,
-  "as_of_market_date": "2026-12-15",
+  "days_observed": 18,
+  "as_of_market_date": "2026-12-16",
   "current_position": "cash",
   "next_session_instruction": "hold cash",
   "strategy": "20/50-day simple moving average; prior-close signal executes next open",
@@ -118,6 +118,12 @@
       "portfolio": 20.0,
       "benchmark": 20.13685,
       "close": 694.530029296875
+    },
+    {
+      "date": "2026-12-16",
+      "portfolio": 20.0,
+      "benchmark": 20.18382,
+      "close": 696.1500244140625
     }
   ],
   "trades": [],
